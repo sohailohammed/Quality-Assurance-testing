@@ -1,0 +1,6 @@
+{
+  "name": "TestPilot AI",
+  "description": "Autonomous Universal Website Testing & Quality Assurance Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
